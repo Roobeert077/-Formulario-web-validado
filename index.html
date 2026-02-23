@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de inscripción</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <main>
+        <h1>Jornada de Programación Web</h1>
+        <p>Formulario de inscripción al evento formativo de HTML, CSS y JavaScript.</p>
+
+        <form id="formulario" novalidate>
+
+            <div class="campo">
+                <label for="nombre">Nombre y apellidos</label>
+                <input type="text" id="nombre" required minlength="3">
+                <div id="errorNombre" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" required>
+                <div id="errorCorreo" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" required min="16">
+                <div id="errorEdad" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="fecha">Fecha del evento</label>
+                <input type="date" id="fecha" required>
+                <div id="errorFecha" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="nivel">Nivel de programación</label>
+                <select id="nivel" required>
+                    <option value="">--- Elige una opción ---</option>
+                    <option value="principiante">Principiante</option>
+                    <option value="intermedio">Intermedio</option>
+                    <option value="avanzado">Avanzado</option>
+                </select>
+                <div id="errorNivel" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label>
+                    <input type="checkbox" id="condiciones" required>
+                    Acepto las condiciones del evento
+                </label>
+                <div id="errorCondiciones" class="texto-error"></div>
+            </div>
+
+            <button type="submit">Inscribirme</button>
+        </form>
+
+        <div id="mensajes" class="mensaje"></div>
+    </main>
+
+    <script src="formularios.js"></script>
+</body>
+
+</html>
